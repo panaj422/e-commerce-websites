@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Wishlist | URBANEDGE </title>
+    <link rel="icon" href="https://yt3.ggpht.com/a/AGF-l78km1YyNXmF0r3-0CycCA0HLA_i6zYn_8NZEg=s900-c-k-c0xffffffff-no-rj-mo" type="image/gif" sizes="16x16">
+    <script src="https://kit.fontawesome.com/4a3b1f73a2.js"></script>
+    <link href="https://fonts.googleapis.com/css?family=Lato&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/cart.css">
+    <style>
+        #wishlistMainContainer { padding: 40px; font-family: Lato, sans-serif; }
+        #wishlistMainContainer h1 { color: #222; }
+        #wishlistGrid { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 24px; }
+        .wishlistCard { background: #fff; border-radius: 12px; box-shadow: 0 2px 16px rgba(0,0,0,0.10); overflow: hidden; width: 200px; position: relative; transition: transform 0.2s; }
+        .wishlistCard:hover { transform: translateY(-4px); }
+        .wishlistCard img { width: 100%; height: 200px; object-fit: cover; }
+        .wishlistCard .info { padding: 12px; }
+        .wishlistCard h3 { margin: 0 0 4px; font-size: 0.95em; color: #222; }
+        .wishlistCard h4 { margin: 0 0 6px; font-size: 0.8em; color: #888; }
+        .wishlistCard h2 { margin: 0; font-size: 1em; color: #e74c3c; }
+        .removeBtn { position: absolute; top: 8px; right: 8px; background: rgba(255,255,255,0.9); border: none; border-radius: 50%; width: 30px; height: 30px; cursor: pointer; font-size: 1em; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }
+        .addCartBtn { display: block; width: calc(100% - 24px); margin: 0 12px 12px; padding: 8px; background: #222; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-family: Lato, sans-serif; font-size: 0.9em; }
+        .addCartBtn:hover { background: #e74c3c; }
+        .emptyMsg { font-size: 1.1em; color: #888; margin-top: 40px; }
+        .emptyMsg a { color: #e74c3c; }
+    </style>
+</head>
+<body>
+    <div id="1"></div>
+    <script>
+        load("header.html");
+        function load(url) {
+            req = new XMLHttpRequest();
+            req.open("GET", url, false);
+            req.send(null);
+            document.getElementById(1).innerHTML = req.responseText;
+        }
+    </script>
+
+    <div id="wishlistMainContainer">
+        <h1>❤️ My Wishlist</h1>
+        <div id="wishlistGrid"></div>
+    </div>
+
+    <div id="4"></div>
+    <script>
+        load("footer.html");
+        function load(url) {
+            req = new XMLHttpRequest();
+            req.open("GET", url, false);
+            req.send(null);
+            document.getElementById(4).innerHTML = req.responseText;
+        }
+    </script>
+    <script src="wishlist.js"></script>
+</body>
+</html>

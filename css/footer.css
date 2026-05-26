@@ -1,0 +1,13 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+footer { background: #111; color: #aaa; padding: 60px 40px 30px; font-family: 'Lato', sans-serif; }
+#containerFooter { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 40px; margin-bottom: 40px; }
+#webFooter h3 { color: #fff; font-size: 1em; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 18px; }
+#webFooter p { color: #777; font-size: 0.9em; margin-bottom: 10px; font-weight: 300; cursor: pointer; transition: color 0.3s; }
+#webFooter p:hover { color: #e74c3c; }
+#credit { text-align: center; border-top: 1px solid #222; padding-top: 24px; color: #555; font-size: 0.85em; }
+#credit a { color: #777; text-decoration: none; transition: color 0.3s; }
+#credit a:hover { color: #e74c3c; }
+@media(max-width: 600px) {
+    footer { padding: 40px 20px 20px; }
+    #containerFooter { gap: 28px; }
+}

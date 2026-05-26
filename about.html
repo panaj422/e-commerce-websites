@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> About | URBANEDGE </title>
+    <link rel="icon" href="https://yt3.ggpht.com/a/AGF-l78km1YyNXmF0r3-0CycCA0HLA_i6zYn_8NZEg=s900-c-k-c0xffffffff-no-rj-mo" type="image/gif" sizes="16x16">
+    <script src="https://kit.fontawesome.com/4a3b1f73a2.js"></script>
+    <link href="https://fonts.googleapis.com/css?family=Playfair+Display:700|Lato:300,400&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Lato', sans-serif; background: #0a0a0a; color: #f0f0f0; }
+
+        /* HERO SECTION */
+        .about-hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 50%, #16213e 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .about-hero::before {
+            content: '';
+            position: absolute;
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(231,76,60,0.15) 0%, transparent 70%);
+            top: -100px; right: -100px;
+            border-radius: 50%;
+        }
+        .about-hero::after {
+            content: '';
+            position: absolute;
+            width: 400px; height: 400px;
+            background: radial-gradient(circle, rgba(52,152,219,0.10) 0%, transparent 70%);
+            bottom: -50px; left: -50px;
+            border-radius: 50%;
+        }
+        .hero-content {
+            text-align: center;
+            z-index: 1;
+            padding: 40px;
+            animation: fadeInUp 1s ease forwards;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        .brand-tag {
+            font-size: 0.85em;
+            letter-spacing: 6px;
+            color: #e74c3c;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+        .hero-name {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5em, 7vw, 5.5em);
+            color: #fff;
+            line-height: 1.1;
+            margin-bottom: 16px;
+        }
+        .hero-name span { color: #e74c3c; }
+        .hero-title {
+            font-size: 1em;
+            letter-spacing: 3px;
+            color: #aaa;
+            text-transform: uppercase;
+            margin-bottom: 32px;
+        }
+        .linkedin-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 32px;
+            background: transparent;
+            border: 1.5px solid #e74c3c;
+            color: #e74c3c;
+            text-decoration: none;
+            font-family: 'Lato', sans-serif;
+            letter-spacing: 2px;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            transition: all 0.3s ease;
+            border-radius: 2px;
+        }
+        .linkedin-btn:hover {
+            background: #e74c3c;
+            color: #fff;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 24px rgba(231,76,60,0.3);
+        }
+        .scroll-hint {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #555;
+            font-size: 0.8em;
+            letter-spacing: 2px;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(8px)} }
+
+        /* ABOUT SECTION */
+        .about-section {
+            padding: 100px 40px;
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+        @media(max-width:768px){
+            .about-section { grid-template-columns: 1fr; gap: 40px; padding: 60px 20px; }
+        }
+        .section-label {
+            font-size: 0.75em;
+            letter-spacing: 5px;
+            color: #e74c3c;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+        .section-heading {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5em;
+            color: #fff;
+            margin-bottom: 24px;
+            line-height: 1.2;
+        }
+        .section-text {
+            color: #aaa;
+            line-height: 1.8;
+            font-size: 1em;
+            font-weight: 300;
+        }
+
+        /* STATS */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+        .stat-card {
+            background: rgba(255,255,255,0.04);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 12px;
+            padding: 28px 24px;
+            text-align: center;
+            transition: border-color 0.3s;
+        }
+        .stat-card:hover { border-color: #e74c3c; }
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5em;
+            color: #e74c3c;
+            display: block;
+        }
+        .stat-label { color: #888; font-size: 0.85em; letter-spacing: 1px; margin-top: 6px; }
+
+        /* SKILLS */
+        .skills-section {
+            background: #111;
+            padding: 80px 40px;
+        }
+        .skills-inner { max-width: 900px; margin: 0 auto; text-align: center; }
+        .skills-section .section-heading { color: #fff; margin-bottom: 50px; }
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            justify-content: center;
+        }
+        .skill-tag {
+            padding: 10px 20px;
+            border: 1px solid rgba(231,76,60,0.3);
+            color: #ddd;
+            border-radius: 100px;
+            font-size: 0.9em;
+            transition: all 0.3s;
+            cursor: default;
+        }
+        .skill-tag:hover { background: #e74c3c; color: #fff; border-color: #e74c3c; }
+
+        /* CONNECT */
+        .connect-section {
+            padding: 100px 40px;
+            text-align: center;
+            background: linear-gradient(180deg, #0a0a0a, #0f0f1a);
+        }
+        .connect-section .section-heading { color: #fff; margin-bottom: 16px; }
+        .connect-section .section-text { margin-bottom: 40px; }
+        .connect-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 18px 40px;
+            background: #0077b5;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 6px;
+            font-family: 'Lato', sans-serif;
+            font-size: 1em;
+            letter-spacing: 1px;
+            transition: all 0.3s;
+        }
+        .connect-btn:hover { background: #005f8e; transform: translateY(-3px); box-shadow: 0 10px 30px rgba(0,119,181,0.3); }
+
+        /* FOOTER SPACER */
+        .footer-credit {
+            text-align: center;
+            padding: 24px;
+            color: #444;
+            font-size: 0.85em;
+            border-top: 1px solid #1a1a1a;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div id="1"></div>
+    <script>
+        load("header.html");
+        function load(url) {
+            req = new XMLHttpRequest();
+            req.open("GET", url, false);
+            req.send(null);
+            document.getElementById(1).innerHTML = req.responseText;
+        }
+    </script>
+
+    <!-- HERO -->
+    <div class="about-hero">
+        <div class="hero-content">
+            <p class="brand-tag">URBANEDGE &mdash; Built by</p>
+            <h1 class="hero-name">Ajay Singh <span>Rajpoot</span></h1>
+            <p class="hero-title">Web Developer &amp; Designer</p>
+            <a class="linkedin-btn" href="https://www.linkedin.com/in/ajay-singh-77940b3b9" target="_blank">
+                <i class="fab fa-linkedin"></i> Connect on LinkedIn
+            </a>
+        </div>
+        <p class="scroll-hint">↓ scroll</p>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="about-section">
+        <div>
+            <p class="section-label">About Me</p>
+            <h2 class="section-heading">Crafting Digital Experiences</h2>
+            <p class="section-text">
+                Hi, I'm <strong style="color:#fff;">Ajay Singh Rajpoot</strong> — a passionate web developer who loves building clean, functional, and visually engaging applications.<br><br>
+                URBANEDGE is a full-stack e-commerce project built with HTML, CSS, and JavaScript — featuring product listings, cart management, wishlists, search, and order placement, all powered by REST APIs.
+            </p>
+        </div>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-number">100%</span>
+                <div class="stat-label">Vanilla JS</div>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">REST</span>
+                <div class="stat-label">API Driven</div>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">4+</span>
+                <div class="stat-label">Pages Built</div>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">📱</span>
+                <div class="stat-label">Responsive</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="skills-section">
+        <div class="skills-inner">
+            <p class="section-label">Tech Stack</p>
+            <h2 class="section-heading">Skills &amp; Technologies</h2>
+            <div class="skills-list">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">REST APIs</span>
+                <span class="skill-tag">XMLHttpRequest</span>
+                <span class="skill-tag">Responsive Design</span>
+                <span class="skill-tag">DOM Manipulation</span>
+                <span class="skill-tag">Git &amp; GitHub</span>
+                <span class="skill-tag">LocalStorage</span>
+                <span class="skill-tag">UI/UX Design</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONNECT -->
+    <div class="connect-section">
+        <p class="section-label">Get In Touch</p>
+        <h2 class="section-heading">Let's Connect</h2>
+        <p class="section-text">Feel free to reach out on LinkedIn for collaborations, opportunities, or just to say hi!</p>
+        <a class="connect-btn" href="https://www.linkedin.com/in/ajay-singh-77940b3b9" target="_blank">
+            <i class="fab fa-linkedin"></i> Visit LinkedIn Profile
+        </a>
+    </div>
+
+    <!-- FOOTER -->
+    <div id="4"></div>
+    <script>
+        load("footer.html");
+        function load(url) {
+            req = new XMLHttpRequest();
+            req.open("GET", url, false);
+            req.send(null);
+            document.getElementById(4).innerHTML = req.responseText;
+        }
+    </script>
+
+</body>
+</html>

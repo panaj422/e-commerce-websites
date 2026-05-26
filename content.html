@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title> CONTENT | URBANEDGE </title>
+    <link href="https://fonts.googleapis.com/css?family=Lato&display=swap" rel="stylesheet">
+    <link rel="icon" href="https://yt3.ggpht.com/a/AGF-l78km1YyNXmF0r3-0CycCA0HLA_i6zYn_8NZEg=s900-c-k-c0xffffffff-no-rj-mo" type="image/gif" sizes="16x16">
+    <link rel="stylesheet" href="css/content.css">
+    <style>
+        #filterBar {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 16px 40px;
+            background: #f9f9f9;
+            border-bottom: 1px solid #eee;
+            flex-wrap: wrap;
+        }
+        #filterBar label { font-weight: bold; font-family: Lato, sans-serif; }
+        #filterBar select, #filterBar input[type=range] { padding: 6px 10px; border-radius: 6px; border: 1px solid #ccc; font-family: Lato, sans-serif; }
+        #priceDisplay { font-family: Lato, sans-serif; font-size: 0.95em; color: #555; min-width: 90px; }
+        #searchResultLabel { font-family: Lato, sans-serif; font-size: 1em; color: #333; padding: 10px 40px 0; }
+        .noResults { text-align: center; padding: 40px; font-family: Lato, sans-serif; color: #888; font-size: 1.1em; }
+    </style>
+</head>
+<body>
+    <!-- Filter Bar -->
+    <div id="filterBar">
+        <label>Category:</label>
+        <select id="categoryFilter">
+            <option value="all">All</option>
+            <option value="clothing">Clothing</option>
+            <option value="accessories">Accessories</option>
+        </select>
+
+        <label>Max Price: </label>
+        <input type="range" id="priceFilter" min="100" max="5000" value="5000" step="100">
+        <span id="priceDisplay">Up to Rs 5000</span>
+
+        <button id="resetFilter" style="padding:6px 14px;background:#222;color:#fff;border:none;border-radius:6px;cursor:pointer;font-family:Lato,sans-serif;">Reset</button>
+    </div>
+
+    <div id="searchResultLabel"></div>
+
+    <div id="mainContainer">
+        <h1> clothing for men and women </h1>
+        <div id="containerClothing"><!-- JS rendered code --></div>
+
+        <h1> accessories for men and women </h1>
+        <div id="containerAccessories"><!-- JS rendered code --></div>
+    </div>
+</body>
+<script src="content.js"></script>
+</html>

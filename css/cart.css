@@ -1,0 +1,20 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #f5f5f5; font-family: 'Lato', sans-serif; padding-top: 70px; }
+#cartMainContainer { padding: 40px; max-width: 1000px; margin: 0 auto; }
+#cartMainContainer h1 { font-size: 1.8em; color: #222; margin-bottom: 8px; }
+#totalItem { color: #888; font-size: 1em; margin-bottom: 30px; font-weight: 400; }
+#boxContainer { display: flex; flex-wrap: wrap; gap: 20px; margin-bottom: 30px; }
+#box { background: #fff; border-radius: 12px; padding: 16px; display: flex; align-items: center; gap: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); width: 100%; max-width: 480px; }
+#box img { width: 90px; height: 90px; object-fit: cover; border-radius: 8px; }
+#box h3 { font-size: 1em; color: #222; margin-bottom: 6px; }
+#box h4 { font-size: 0.9em; color: #e74c3c; }
+#totalContainer { background: #fff; border-radius: 12px; padding: 30px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); max-width: 380px; margin-left: auto; }
+#total h2 { font-size: 1.2em; color: #222; margin-bottom: 16px; letter-spacing: 1px; text-transform: uppercase; }
+#total h4 { font-size: 1.4em; color: #e74c3c; margin-bottom: 24px; }
+#button button { width: 100%; padding: 14px; background: #222; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-family: 'Lato', sans-serif; font-size: 1em; letter-spacing: 2px; text-transform: uppercase; transition: background 0.3s; }
+#button button:hover { background: #e74c3c; }
+#button a { text-decoration: none; color: #fff; }
+@media(max-width: 600px) {
+    #cartMainContainer { padding: 20px; }
+    #totalContainer { max-width: 100%; }
+}

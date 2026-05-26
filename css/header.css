@@ -1,0 +1,30 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+header { background: #111; position: fixed; top: 0; width: 100%; z-index: 1000; box-shadow: 0 2px 12px rgba(0,0,0,0.3); }
+header section { padding: 0 40px; }
+#container { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 20px; }
+#shopName a { font-family: 'Lato', sans-serif; font-size: 1.5em; color: #fff; text-decoration: none; letter-spacing: 2px; }
+#shopName a b { color: #e74c3c; }
+#collection { display: flex; gap: 24px; }
+#collection div a { color: #ccc; text-decoration: none; font-family: 'Lato', sans-serif; font-size: 0.9em; letter-spacing: 2px; transition: color 0.3s; }
+#collection div a:hover { color: #e74c3c; }
+#search { display: flex; align-items: center; background: #222; border-radius: 30px; padding: 8px 16px; gap: 10px; flex: 1; max-width: 380px; }
+#search input { background: transparent; border: none; outline: none; color: #fff; font-family: 'Lato', sans-serif; font-size: 0.9em; width: 100%; }
+#search input::placeholder { color: #666; }
+.search { color: #888; cursor: pointer; transition: color 0.3s; }
+.search:hover { color: #e74c3c; }
+#user { display: flex; align-items: center; gap: 16px; }
+#user a { color: #ccc; text-decoration: none; font-size: 1.4em; transition: color 0.3s; position: relative; }
+#user a:hover { color: #e74c3c; }
+.addedToCart { position: relative; }
+#badge { position: absolute; top: -10px; right: -10px; background: #e74c3c; color: #fff; border-radius: 50%; width: 18px; height: 18px; font-size: 0.55em; display: flex; align-items: center; justify-content: center; font-style: normal; }
+.userIcon { font-size: 1.4em; }
+@media(max-width: 768px) {
+    header section { padding: 0 16px; }
+    #search { max-width: 180px; }
+    #collection { gap: 12px; }
+    #shopName a { font-size: 1.2em; }
+}
+@media(max-width: 500px) {
+    #collection { display: none; }
+    #search { max-width: 140px; }
+}

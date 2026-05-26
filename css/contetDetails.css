@@ -1,0 +1,22 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #f9f9f9; font-family: 'Lato', sans-serif; padding-top: 70px; }
+#containerProduct { padding: 40px; max-width: 1100px; margin: 0 auto; }
+#containerD { display: flex; gap: 60px; align-items: flex-start; flex-wrap: wrap; }
+#imageSection { flex: 1; min-width: 300px; }
+#imgDetails { width: 100%; max-width: 420px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.12); object-fit: cover; }
+#productDetails { flex: 1; min-width: 280px; }
+#productDetails h1 { font-size: 1.8em; color: #222; margin-bottom: 8px; }
+#productDetails h4 { font-size: 1em; color: #999; margin-bottom: 20px; letter-spacing: 1px; }
+#details { margin-bottom: 24px; }
+#details h3 { font-size: 1.4em; color: #e74c3c; margin-bottom: 12px; }
+#details p { color: #666; line-height: 1.7; font-size: 0.95em; }
+#productPreview { margin-bottom: 28px; }
+#productPreview h3 { font-size: 1em; color: #444; margin-bottom: 14px; letter-spacing: 1px; text-transform: uppercase; }
+#previewImg { width: 70px; height: 70px; object-fit: cover; border-radius: 8px; cursor: pointer; margin-right: 10px; border: 2px solid transparent; transition: border-color 0.3s, transform 0.2s; }
+#previewImg:hover { border-color: #e74c3c; transform: scale(1.05); }
+#button button { padding: 14px 36px; background: #222; color: #fff; border: none; border-radius: 6px; cursor: pointer; font-family: 'Lato', sans-serif; font-size: 1em; letter-spacing: 2px; text-transform: uppercase; transition: background 0.3s, transform 0.2s; }
+#button button:hover { background: #e74c3c; transform: translateY(-2px); }
+@media(max-width: 768px) {
+    #containerProduct { padding: 20px; }
+    #containerD { gap: 30px; }
+}
